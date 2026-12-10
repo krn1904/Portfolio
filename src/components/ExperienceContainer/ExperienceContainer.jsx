@@ -1,4 +1,3 @@
-import uniqid from 'uniqid'
 import { TechnologyIcon } from '../TechnologyIcon/TechnologyIcon'
 import './ExperienceContainer.css'
 
@@ -29,7 +28,7 @@ const ExperienceContainer = ({ experience, isLast = false }) => {
         {hasHighlights ? (
           <ul className='experience-card__highlights'>
             {highlightItems.map((highlight) => (
-              <li key={uniqid()} className='experience-card__highlight-item'>
+              <li key={highlight} className='experience-card__highlight-item'>
                 <span className='experience-card__highlight-bullet' aria-hidden='true' />
                 <span>{highlight}</span>
               </li>
@@ -40,7 +39,7 @@ const ExperienceContainer = ({ experience, isLast = false }) => {
         {experience.details?.length ? (
           <ul className='experience-card__tags'>
             {experience.details.map((detail) => (
-              <li key={uniqid()} className='btn btn--plain experience-card__tag'>
+              <li key={detail} className='btn btn--plain experience-card__tag'>
                 <TechnologyIcon name={detail} />
                 {detail}
               </li>

@@ -1,4 +1,3 @@
-import uniqid from 'uniqid'
 import { experiences } from '../../portfolio'
 import ExperienceContainer from '../ExperienceContainer/ExperienceContainer'
 import './Experience.css'
@@ -14,7 +13,7 @@ const Experiences = () => {
       <div className='experiences__timeline'>
         {experiences.map((experience, index) => (
           <ExperienceContainer
-            key={uniqid()}
+            key={`${experience.company}-${experience.title}-${experience.startDate}`}
             experience={experience}
             isLast={index === experiences.length - 1}
           />
