@@ -1,4 +1,3 @@
-import uniqid from 'uniqid'
 import { projects } from '../../portfolio'
 import ProjectContainer from '../ProjectContainer/ProjectContainer'
 import './Projects.css'
@@ -12,8 +11,8 @@ const Projects = () => {
       <p className='section__subtitle'>Selected work spanning product launches, experiments, and learning builds.</p>
 
       <div className='projects__grid'>
-        {projects.map((project) => (
-          <ProjectContainer key={project.name || uniqid()} project={project} />
+        {projects.map((project, index) => (
+          <ProjectContainer key={project.name || index} project={project} />
         ))}
       </div>
     </section>

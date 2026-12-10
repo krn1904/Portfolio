@@ -2,7 +2,7 @@ import profilePhoto from './assets/karan-soni-image.png'
 
 const header = {
   // all the properties are optional - can be left empty or deleted
-  homepage: process.env.REACT_APP_PORTFOLIOURL,
+  homepage: import.meta.env.REACT_APP_PORTFOLIOURL,
   title: 'Hey!', // can be removed if we are using KS as the left header text
 }
 
@@ -123,7 +123,7 @@ const projects = [
   //     'TextUtils: Your ultimate text companion. A versatile tool offering text analysis, word counting, and conversion capabilities."',
   //   stack: ['JavaScript', 'HTML', 'CSS'],
   //   sourceCode: "https://github.com/krn1904/textutils",
-  //   livePreview: process.env.REACT_APP_TEXTUTILSURL
+  //   livePreview: import.meta.env.REACT_APP_TEXTUTILSURL
   // },
   {
     name: 'ShelfLife - Retail Expiry Tracking',
@@ -131,7 +131,7 @@ const projects = [
       'Multi-tenant back-of-house platform for convenience retail that stops stock expiring unnoticed. Staff photograph the delivery docket and OCR turns it into intake lines matched to the supplier and catalogue. A nightly Edge Function on pg_cron generates half-price and last-day reminders from each batch\'s shelf life. Four roles are isolated with Postgres row-level security, verified by an automated cross-organisation test in CI.',
     stack: ['Next.js', 'React', 'TypeScript', 'Supabase', 'PostgreSQL', 'Tailwind CSS', 'AWS Textract', 'GitHub Actions'],
     sourceCode: 'https://github.com/krn1904/shelflife',
-    livePreview: process.env.REACT_APP_SHELFLIFEURL
+    livePreview: import.meta.env.REACT_APP_SHELFLIFEURL
   },
   {
     name: 'Persona Chatbot - Chat With Your Documents',
@@ -139,7 +139,7 @@ const projects = [
       'Persona-driven RAG chatbot that answers questions from your own documents and cites its sources. Each persona (tutor, code reviewer, interview coach) is a swappable prompt file with its own knowledge base, chunked and embedded into a Chroma vector index. Users can upload PDFs or text files for the session, which take priority over the persona\'s built-in documents. Guardrails fall back to "I don\'t know" when nothing relevant is found and treat uploaded files as data, not instructions. One shared engine powers both a command-line tool and a Streamlit web app on Gemini\'s free tier.',
     stack: ['Python', 'Gemini AI', 'RAG', 'ChromaDB', 'Embeddings', 'Streamlit'],
     sourceCode: 'https://github.com/krn1904/AI-chatbot-personas',
-    livePreview: process.env.REACT_APP_PERSONACHATBOTURL
+    livePreview: import.meta.env.REACT_APP_PERSONACHATBOTURL
   },
   {
     name: 'Brief - Personalized News',
@@ -147,7 +147,7 @@ const projects = [
       'Personalized, multi-source news aggregator that collects, cleans, deduplicates, clusters, and tags stories from RSS and different news sources. Uses Gemini AI for topic tagging and on-demand article summaries, with cached summaries shared across signed-in users. Learns from each user vote to update topic interests and rank a fresh, diverse feed by interest, freshness, and source variety.',
     stack: ['Next.js', 'TypeScript', 'PostgreSQL', 'Drizzle ORM', 'NextAuth', 'Gemini AI', 'GitHub Actions'],
     sourceCode: 'https://github.com/krn1904/News-Aggregator',
-    livePreview: process.env.REACT_APP_BRIEFURL
+    livePreview: import.meta.env.REACT_APP_BRIEFURL
   },
   {
     name: 'Artify - Custom Artwork Marketplace',
@@ -155,7 +155,7 @@ const projects = [
       'Full-stack marketplace platform enabling artists to showcase portfolios and customers to commission custom artwork. Implements role-based authentication, paginated artwork browsing with tag filtering, favorites system, and complete commission lifecycle management from request to completion with status notifications.',
     stack: ['Next.js', 'TypeScript', 'MongoDB', 'NextAuth', 'React Hook Form', 'Zod', 'Radix UI'],
     sourceCode: 'https://github.com/krn1904/artify',
-    livePreview: process.env.REACT_APP_ARTIFYURL
+    livePreview: import.meta.env.REACT_APP_ARTIFYURL
   },
   {
     name: 'Real-Time Chat Application',
@@ -163,7 +163,7 @@ const projects = [
       'Full-stack WebSocket chat app with room-based messaging, live connection status, and session-based message history. Features React frontend with custom hooks for connection management, Node.js/Express backend with WebSocket server, and automatic reconnection with message queuing.',
     stack: ['React', 'Node.js', 'Express', 'WebSocket', 'MongoDB', 'Bootstrap'],
     sourceCode: 'https://github.com/krn1904/Chat-app',
-    livePreview: process.env.REACT_APP_CHATAPPFEURL
+    livePreview: import.meta.env.REACT_APP_CHATAPPFEURL
   },
   {
     name: 'Work Hours Bot',
@@ -171,7 +171,7 @@ const projects = [
       'A Telegram bot for tracking work hours with natural language parsing. Supports bi-weekly pay cycles, category tracking, pay rate calculations, and automated daily reminders. Built for serverless deployment on Vercel with MongoDB backend.',
     stack: ['Node.js', 'MongoDB', 'Telegram Bot API', 'Vercel', 'GitHub Actions'],
     sourceCode: 'https://github.com/krn1904/workHoursBot',
-    // livePreview: process.env.TELEGRAM_BOT_USERNAME || '@your_work_hours_bot'
+    // livePreview: import.meta.env.TELEGRAM_BOT_USERNAME || '@your_work_hours_bot'
   },
   {
     name: 'Music Subscription Platform - AWS',
